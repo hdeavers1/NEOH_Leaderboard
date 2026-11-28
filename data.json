@@ -62,8 +62,8 @@
   "MAYO#795": {
     "name": "Auto Piloting",
     "tag": "MAYO#795",
-    "rank": "PLATINUM 2",
-    "rating": 1921.4,
+    "rank": "PLATINUM 3",
+    "rating": 1936.6,
     "characters": [
       "Falcon",
       "DK"
@@ -72,7 +72,7 @@
       "94.5",
       "5.5"
     ],
-    "wins": 143,
+    "wins": 144,
     "losses": 157
   },
   "PANC#613": {
@@ -564,15 +564,15 @@
   "VINS#677": {
     "name": "Bozo Maxxing",
     "tag": "VINS#677",
-    "rank": "DIAMOND 3",
-    "rating": 2163.9,
+    "rank": "MASTER 2",
+    "rating": 2298,
     "characters": [
       "Falcon"
     ],
     "percentages": [
       "100.0"
     ],
-    "wins": 10,
+    "wins": 13,
     "losses": 9
   },
   "WIZ#007": {
