@@ -62,18 +62,18 @@
   "MAYO#795": {
     "name": "Auto Piloting",
     "tag": "MAYO#795",
-    "rank": "PLATINUM 3",
-    "rating": 1935,
+    "rank": "PLATINUM 2",
+    "rating": 1917.3,
     "characters": [
       "Falcon",
       "DK"
     ],
     "percentages": [
-      "94.1",
-      "5.9"
+      "93.8",
+      "6.2"
     ],
-    "wins": 149,
-    "losses": 162
+    "wins": 151,
+    "losses": 166
   },
   "PANC#613": {
     "name": "panchito$",
@@ -406,18 +406,18 @@
   "DANK#954": {
     "name": "Fuelperks",
     "tag": "DANK#954",
-    "rank": "GOLD 2",
-    "rating": 1551.3,
+    "rank": "GOLD 1",
+    "rating": 1530.8,
     "characters": [
       "Marth",
       "Puff"
     ],
     "percentages": [
-      "61.1",
-      "38.9"
+      "61.3",
+      "38.7"
     ],
-    "wins": 85,
-    "losses": 84
+    "wins": 86,
+    "losses": 87
   },
   "NCRO#183": {
     "name": "XP Waste",
