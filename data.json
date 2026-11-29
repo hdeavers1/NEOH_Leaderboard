@@ -49,15 +49,15 @@
     "name": "4X LVG ETF",
     "tag": "QCUM#685",
     "rank": "GOLD 2",
-    "rating": 1549.2,
+    "rating": 1607,
     "characters": [
       "Fox"
     ],
     "percentages": [
       "100.0"
     ],
-    "wins": 10,
-    "losses": 9
+    "wins": 16,
+    "losses": 14
   },
   "MAYO#795": {
     "name": "Auto Piloting",
@@ -347,17 +347,17 @@
     "name": "9th at SecWind",
     "tag": "YOSH#458",
     "rank": "PLATINUM 1",
-    "rating": 1771.2,
+    "rating": 1756.7,
     "characters": [
       "Yoshi",
       "DK"
     ],
     "percentages": [
-      "96.5",
-      "3.5"
+      "96.6",
+      "3.4"
     ],
-    "wins": 99,
-    "losses": 118
+    "wins": 103,
+    "losses": 124
   },
   "DEE#218": {
     "name": "eyes emoji",
@@ -407,17 +407,17 @@
     "name": "Fuelperks",
     "tag": "DANK#954",
     "rank": "GOLD 2",
-    "rating": 1565.6,
+    "rating": 1551.3,
     "characters": [
       "Marth",
       "Puff"
     ],
     "percentages": [
-      "60.9",
-      "39.1"
+      "61.1",
+      "38.9"
     ],
     "wins": 85,
-    "losses": 82
+    "losses": 84
   },
   "NCRO#183": {
     "name": "XP Waste",
@@ -564,16 +564,16 @@
   "VINS#677": {
     "name": "Bozo Maxxing",
     "tag": "VINS#677",
-    "rank": "MASTER 2",
-    "rating": 2298,
+    "rank": "MASTER 1",
+    "rating": 2244.2,
     "characters": [
       "Falcon"
     ],
     "percentages": [
       "100.0"
     ],
-    "wins": 13,
-    "losses": 9
+    "wins": 16,
+    "losses": 12
   },
   "WIZ#007": {
     "name": "wizardbones",
