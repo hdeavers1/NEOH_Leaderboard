@@ -63,17 +63,17 @@
     "name": "Auto Piloting",
     "tag": "MAYO#795",
     "rank": "PLATINUM 3",
-    "rating": 1936.6,
+    "rating": 1935,
     "characters": [
       "Falcon",
       "DK"
     ],
     "percentages": [
-      "94.5",
-      "5.5"
+      "94.1",
+      "5.9"
     ],
-    "wins": 144,
-    "losses": 157
+    "wins": 149,
+    "losses": 162
   },
   "PANC#613": {
     "name": "panchito$",
@@ -306,18 +306,18 @@
   "PGH#412": {
     "name": "Ft. PGH Carroll",
     "tag": "PGH#412",
-    "rank": "DIAMOND 1",
-    "rating": 2006.2,
+    "rank": "DIAMOND 2",
+    "rating": 2095.8,
     "characters": [
       "Peach",
       "Fox"
     ],
     "percentages": [
-      "97.1",
-      "2.9"
+      "96.5",
+      "3.5"
     ],
-    "wins": 15,
-    "losses": 2
+    "wins": 23,
+    "losses": 4
   },
   "SERE#225": {
     "name": "sp1nda",
