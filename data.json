@@ -63,17 +63,17 @@
     "name": "Auto Piloting",
     "tag": "MAYO#795",
     "rank": "PLATINUM 1",
-    "rating": 1802.5,
+    "rating": 1777.3,
     "characters": [
       "Falcon",
       "DK"
     ],
     "percentages": [
-      "94.0",
-      "6.0"
+      "94.1",
+      "5.9"
     ],
-    "wins": 161,
-    "losses": 186
+    "wins": 163,
+    "losses": 191
   },
   "PANC#613": {
     "name": "panchito$",
@@ -265,19 +265,19 @@
     "name": "Young Wunna",
     "tag": "WEGG#462",
     "rank": "DIAMOND 1",
-    "rating": 2026,
+    "rating": 2020.6,
     "characters": [
       "Fox",
       "Marth",
       "Falcon"
     ],
     "percentages": [
-      "59.7",
-      "35.3",
+      "59.6",
+      "35.4",
       "5.0"
     ],
-    "wins": 81,
-    "losses": 86
+    "wins": 82,
+    "losses": 87
   },
   "DNZO#333": {
     "name": "the thinker",
@@ -407,16 +407,16 @@
     "name": "Fuelperks",
     "tag": "DANK#954",
     "rank": "GOLD 1",
-    "rating": 1519.2,
+    "rating": 1531.3,
     "characters": [
       "Marth",
       "Puff"
     ],
     "percentages": [
-      "61.6",
-      "38.1"
+      "61.8",
+      "37.9"
     ],
-    "wins": 88,
+    "wins": 89,
     "losses": 89
   },
   "NCRO#183": {
