@@ -63,17 +63,17 @@
     "name": "Auto Piloting",
     "tag": "MAYO#795",
     "rank": "PLATINUM 1",
-    "rating": 1777.3,
+    "rating": 1801.3,
     "characters": [
       "Falcon",
       "DK"
     ],
     "percentages": [
-      "94.1",
-      "5.9"
+      "94.4",
+      "5.6"
     ],
-    "wins": 163,
-    "losses": 191
+    "wins": 173,
+    "losses": 199
   },
   "PANC#613": {
     "name": "panchito$",
@@ -177,15 +177,15 @@
     "name": "6thOnTierlist",
     "tag": "JUST#577",
     "rank": "GRANDMASTER",
-    "rating": 2536.4,
+    "rating": 2536.3,
     "characters": [
       "Sheik"
     ],
     "percentages": [
       "100.0"
     ],
-    "wins": 44,
-    "losses": 12
+    "wins": 49,
+    "losses": 15
   },
   "SPOT#861": {
     "name": "Stimulant fiend",
@@ -265,19 +265,19 @@
     "name": "Young Wunna",
     "tag": "WEGG#462",
     "rank": "DIAMOND 1",
-    "rating": 2020.6,
+    "rating": 2030.3,
     "characters": [
       "Fox",
       "Marth",
       "Falcon"
     ],
     "percentages": [
-      "59.6",
-      "35.4",
-      "5.0"
+      "60.3",
+      "35.0",
+      "4.7"
     ],
-    "wins": 82,
-    "losses": 87
+    "wins": 88,
+    "losses": 92
   },
   "DNZO#333": {
     "name": "the thinker",
@@ -406,17 +406,17 @@
   "DANK#954": {
     "name": "Fuelperks",
     "tag": "DANK#954",
-    "rank": "GOLD 1",
-    "rating": 1531.3,
+    "rank": "GOLD 2",
+    "rating": 1556.5,
     "characters": [
       "Marth",
       "Puff"
     ],
     "percentages": [
-      "61.8",
-      "37.9"
+      "62.2",
+      "37.6"
     ],
-    "wins": 89,
+    "wins": 91,
     "losses": 89
   },
   "NCRO#183": {
@@ -514,7 +514,7 @@
     "losses": 0
   },
   "LAND#19": {
-    "name": "sick day",
+    "name": "sweet",
     "tag": "LAND#19",
     "rank": "NONE",
     "rating": 0,
