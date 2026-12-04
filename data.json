@@ -407,17 +407,17 @@
     "name": "Fuelperks",
     "tag": "DANK#954",
     "rank": "GOLD 2",
-    "rating": 1556.5,
+    "rating": 1563.2,
     "characters": [
       "Marth",
       "Puff"
     ],
     "percentages": [
-      "62.2",
-      "37.6"
+      "62.5",
+      "37.3"
     ],
-    "wins": 91,
-    "losses": 89
+    "wins": 92,
+    "losses": 90
   },
   "NCRO#183": {
     "name": "XP Waste",
@@ -565,7 +565,7 @@
     "name": "Bozo Maxxing",
     "tag": "VINS#677",
     "rank": "MASTER 1",
-    "rating": 2244.2,
+    "rating": 2196.7,
     "characters": [
       "Falcon"
     ],
@@ -573,7 +573,7 @@
       "100.0"
     ],
     "wins": 16,
-    "losses": 12
+    "losses": 13
   },
   "WIZ#007": {
     "name": "wizardbones",
