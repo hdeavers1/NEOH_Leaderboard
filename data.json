@@ -407,17 +407,17 @@
     "name": "Fuelperks",
     "tag": "DANK#954",
     "rank": "GOLD 2",
-    "rating": 1563.2,
+    "rating": 1564.8,
     "characters": [
       "Marth",
       "Puff"
     ],
     "percentages": [
-      "62.5",
-      "37.3"
+      "62.7",
+      "37.1"
     ],
-    "wins": 92,
-    "losses": 90
+    "wins": 94,
+    "losses": 91
   },
   "NCRO#183": {
     "name": "XP Waste",
