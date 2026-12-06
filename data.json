@@ -265,7 +265,7 @@
     "name": "Young Wunna",
     "tag": "WEGG#462",
     "rank": "DIAMOND 1",
-    "rating": 2030.3,
+    "rating": 2037.5,
     "characters": [
       "Fox",
       "Marth",
@@ -273,11 +273,11 @@
     ],
     "percentages": [
       "60.3",
-      "35.0",
-      "4.7"
+      "35.1",
+      "4.6"
     ],
-    "wins": 88,
-    "losses": 92
+    "wins": 89,
+    "losses": 93
   },
   "DNZO#333": {
     "name": "the thinker",
@@ -363,15 +363,15 @@
     "name": "eyes emoji",
     "tag": "DEE#218",
     "rank": "GOLD 2",
-    "rating": 1565.4,
+    "rating": 1609.6,
     "characters": [
       "Mewtwo"
     ],
     "percentages": [
       "100.0"
     ],
-    "wins": 7,
-    "losses": 8
+    "wins": 9,
+    "losses": 9
   },
   "SUCC#860": {
     "name": "Wahey",
