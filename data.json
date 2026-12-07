@@ -63,7 +63,7 @@
     "name": "Auto Piloting",
     "tag": "MAYO#795",
     "rank": "PLATINUM 1",
-    "rating": 1801.3,
+    "rating": 1818,
     "characters": [
       "Falcon",
       "DK"
@@ -72,8 +72,8 @@
       "94.4",
       "5.6"
     ],
-    "wins": 173,
-    "losses": 199
+    "wins": 174,
+    "losses": 200
   },
   "PANC#613": {
     "name": "panchito$",
@@ -265,18 +265,18 @@
     "name": "Young Wunna",
     "tag": "WEGG#462",
     "rank": "DIAMOND 1",
-    "rating": 2040.7,
+    "rating": 2047.6,
     "characters": [
       "Fox",
       "Marth",
       "Falcon"
     ],
     "percentages": [
-      "60.5",
-      "34.9",
+      "60.8",
+      "34.6",
       "4.6"
     ],
-    "wins": 90,
+    "wins": 91,
     "losses": 93
   },
   "DNZO#333": {
@@ -537,20 +537,6 @@
     "wins": 7,
     "losses": 8
   },
-  "JFOX#178": {
-    "name": "Just's Fox",
-    "tag": "JFOX#178",
-    "rank": "SILVER 3",
-    "rating": 1360.6,
-    "characters": [
-      "Fox"
-    ],
-    "percentages": [
-      "100.0"
-    ],
-    "wins": 2,
-    "losses": 5
-  },
   "COCK#0": {
     "name": "Yung Weej",
     "tag": "COCK#0",
@@ -579,18 +565,18 @@
     "name": "wizardbones",
     "tag": "WIZ#007",
     "rank": "BRONZE 1",
-    "rating": 682.5,
+    "rating": 585,
     "characters": [
       "Falcon",
       "Fox",
       "G&W"
     ],
     "percentages": [
-      "76.2",
-      "19.0",
-      "4.8"
+      "82.8",
+      "13.8",
+      "3.4"
     ],
     "wins": 4,
-    "losses": 6
+    "losses": 10
   }
 }
