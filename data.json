@@ -3,16 +3,16 @@
     "name": "I<3 RaptorBoost",
     "tag": "WWJ#916",
     "rank": "PLATINUM 1",
-    "rating": 1753.7,
+    "rating": 1792.6,
     "characters": [
       "Falcon",
       "Falco"
     ],
     "percentages": [
-      "93.0",
-      "7.0"
+      "93.5",
+      "6.5"
     ],
-    "wins": 20,
+    "wins": 22,
     "losses": 17
   },
   "JUBS#579": {
@@ -221,15 +221,15 @@
     "name": "2framez",
     "tag": "BLSE#808",
     "rank": "GRANDMASTER",
-    "rating": 2434.1,
+    "rating": 2521.9,
     "characters": [
       "Pikachu"
     ],
     "percentages": [
       "100.0"
     ],
-    "wins": 18,
-    "losses": 0
+    "wins": 24,
+    "losses": 1
   },
   "FLOW#08": {
     "name": "Flow",
@@ -265,7 +265,7 @@
     "name": "Young Wunna",
     "tag": "WEGG#462",
     "rank": "DIAMOND 1",
-    "rating": 2047.6,
+    "rating": 2063.2,
     "characters": [
       "Fox",
       "Marth",
@@ -274,10 +274,10 @@
     "percentages": [
       "60.8",
       "34.6",
-      "4.6"
+      "4.5"
     ],
-    "wins": 91,
-    "losses": 93
+    "wins": 98,
+    "losses": 97
   },
   "DNZO#333": {
     "name": "the thinker",
@@ -406,8 +406,8 @@
   "DANK#954": {
     "name": "Fuelperks",
     "tag": "DANK#954",
-    "rank": "GOLD 2",
-    "rating": 1555.7,
+    "rank": "GOLD 1",
+    "rating": 1547.5,
     "characters": [
       "Marth",
       "Puff"
@@ -416,8 +416,8 @@
       "63.2",
       "36.6"
     ],
-    "wins": 96,
-    "losses": 93
+    "wins": 97,
+    "losses": 95
   },
   "NCRO#183": {
     "name": "XP Waste",
@@ -537,6 +537,20 @@
     "wins": 7,
     "losses": 8
   },
+  "JFOX#178": {
+    "name": "Just's Fox",
+    "tag": "JFOX#178",
+    "rank": "SILVER 3",
+    "rating": 1360.6,
+    "characters": [
+      "Fox"
+    ],
+    "percentages": [
+      "100.0"
+    ],
+    "wins": 2,
+    "losses": 5
+  },
   "COCK#0": {
     "name": "Yung Weej",
     "tag": "COCK#0",
@@ -565,18 +579,18 @@
     "name": "wizardbones",
     "tag": "WIZ#007",
     "rank": "BRONZE 1",
-    "rating": 585,
+    "rating": 554.7,
     "characters": [
       "Falcon",
       "Fox",
       "G&W"
     ],
     "percentages": [
-      "82.8",
-      "13.8",
-      "3.4"
+      "85.7",
+      "11.4",
+      "2.9"
     ],
     "wins": 4,
-    "losses": 10
+    "losses": 12
   }
 }
