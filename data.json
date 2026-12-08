@@ -579,18 +579,18 @@
     "name": "wizardbones",
     "tag": "WIZ#007",
     "rank": "BRONZE 1",
-    "rating": 554.7,
+    "rating": 546.9,
     "characters": [
       "Falcon",
-      "Fox",
-      "G&W"
+      "G&W",
+      "Fox"
     ],
     "percentages": [
-      "85.7",
-      "11.4",
-      "2.9"
+      "82.6",
+      "8.7",
+      "8.7"
     ],
-    "wins": 4,
-    "losses": 12
+    "wins": 5,
+    "losses": 16
   }
 }
