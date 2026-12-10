@@ -3,16 +3,16 @@
     "name": "I<3 RaptorBoost",
     "tag": "WWJ#916",
     "rank": "PLATINUM 1",
-    "rating": 1792.6,
+    "rating": 1829.2,
     "characters": [
       "Falcon",
       "Falco"
     ],
     "percentages": [
-      "93.5",
-      "6.5"
+      "93.8",
+      "6.3"
     ],
-    "wins": 22,
+    "wins": 24,
     "losses": 17
   },
   "JUBS#579": {
@@ -197,16 +197,6 @@
     "wins": 0,
     "losses": 0
   },
-  "GRIM#801": {
-    "name": "Shiesty",
-    "tag": "GRIM#801",
-    "rank": "NONE",
-    "rating": 0,
-    "characters": [],
-    "percentages": [],
-    "wins": 0,
-    "losses": 0
-  },
   "GHST#232": {
     "name": "Ghast",
     "tag": "GHST#232",
@@ -290,18 +280,18 @@
     "losses": 0
   },
   "KM#12": {
-    "name": "canPlayTil 7:30",
+    "name": "kneemaster12",
     "tag": "KM#12",
     "rank": "PLATINUM 1",
-    "rating": 1776.8,
+    "rating": 1812.5,
     "characters": [
       "Ganon"
     ],
     "percentages": [
       "100.0"
     ],
-    "wins": 8,
-    "losses": 5
+    "wins": 10,
+    "losses": 9
   },
   "PGH#412": {
     "name": "ChristmsCarroll",
@@ -407,17 +397,17 @@
     "name": "Fuelperks",
     "tag": "DANK#954",
     "rank": "GOLD 1",
-    "rating": 1503,
+    "rating": 1510.1,
     "characters": [
       "Marth",
       "Puff"
     ],
     "percentages": [
-      "63.3",
-      "36.5"
+      "63.2",
+      "36.6"
     ],
-    "wins": 97,
-    "losses": 98
+    "wins": 98,
+    "losses": 99
   },
   "NCRO#183": {
     "name": "XP Waste",
@@ -432,12 +422,22 @@
   "MOSHI#0": {
     "name": "Kind Hetreoflex",
     "tag": "MOSHI#0",
-    "rank": "NONE",
-    "rating": 0,
-    "characters": [],
-    "percentages": [],
-    "wins": 0,
-    "losses": 0
+    "rank": "GOLD 2",
+    "rating": 1594.9,
+    "characters": [
+      "Peach",
+      "Falco",
+      "Ness",
+      "Fox"
+    ],
+    "percentages": [
+      "41.7",
+      "33.3",
+      "22.9",
+      "2.1"
+    ],
+    "wins": 10,
+    "losses": 13
   },
   "SMEG#879": {
     "name": "FURBY",
@@ -556,12 +556,18 @@
   "COCK#0": {
     "name": "Yung Weej",
     "tag": "COCK#0",
-    "rank": "NONE",
-    "rating": 0,
-    "characters": [],
-    "percentages": [],
-    "wins": 0,
-    "losses": 0
+    "rank": "PLATINUM 1",
+    "rating": 1770.2,
+    "characters": [
+      "Ganon",
+      "Fox"
+    ],
+    "percentages": [
+      "87.5",
+      "12.5"
+    ],
+    "wins": 14,
+    "losses": 10
   },
   "VINS#677": {
     "name": "Bozo Maxxing",
