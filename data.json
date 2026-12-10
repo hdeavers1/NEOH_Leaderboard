@@ -128,12 +128,22 @@
   "FUEL#375": {
     "name": "Fuelperks",
     "tag": "FUEL#375",
-    "rank": "NONE",
-    "rating": 0,
-    "characters": [],
-    "percentages": [],
-    "wins": 0,
-    "losses": 0
+    "rank": "GOLD 2",
+    "rating": 1596,
+    "characters": [
+      "Peach",
+      "Pikachu",
+      "Fox",
+      "Falcon"
+    ],
+    "percentages": [
+      "75.5",
+      "6.1",
+      "6.1",
+      "6.1"
+    ],
+    "wins": 12,
+    "losses": 9
   },
   "FRUM#591": {
     "name": "Doc Holliday",
@@ -152,12 +162,16 @@
   "CUTS#327": {
     "name": "Drexciya",
     "tag": "CUTS#327",
-    "rank": "NONE",
-    "rating": 0,
-    "characters": [],
-    "percentages": [],
-    "wins": 0,
-    "losses": 0
+    "rank": "DIAMOND 1",
+    "rating": 2050.9,
+    "characters": [
+      "Samus"
+    ],
+    "percentages": [
+      "100.0"
+    ],
+    "wins": 12,
+    "losses": 8
   },
   "ASIG#701": {
     "name": "aSig",
@@ -190,6 +204,16 @@
   "SPOT#861": {
     "name": "Stimulant fiend",
     "tag": "SPOT#861",
+    "rank": "NONE",
+    "rating": 0,
+    "characters": [],
+    "percentages": [],
+    "wins": 0,
+    "losses": 0
+  },
+  "GRIM#801": {
+    "name": "Shiesty",
+    "tag": "GRIM#801",
     "rank": "NONE",
     "rating": 0,
     "characters": [],
@@ -423,20 +447,18 @@
     "name": "Kind Hetreoflex",
     "tag": "MOSHI#0",
     "rank": "GOLD 2",
-    "rating": 1594.9,
+    "rating": 1647.1,
     "characters": [
       "Peach",
       "Falco",
-      "Ness",
-      "Fox"
+      "Ness"
     ],
     "percentages": [
-      "41.7",
-      "33.3",
-      "22.9",
-      "2.1"
+      "45.1",
+      "31.4",
+      "21.6"
     ],
-    "wins": 10,
+    "wins": 11,
     "losses": 13
   },
   "SMEG#879": {
