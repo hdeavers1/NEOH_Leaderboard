@@ -129,7 +129,7 @@
     "name": "Fuelperks",
     "tag": "FUEL#375",
     "rank": "GOLD 2",
-    "rating": 1596,
+    "rating": 1566.1,
     "characters": [
       "Peach",
       "Pikachu",
@@ -137,13 +137,13 @@
       "Falcon"
     ],
     "percentages": [
-      "75.5",
-      "6.1",
-      "6.1",
-      "6.1"
+      "76.5",
+      "5.9",
+      "5.9",
+      "5.9"
     ],
     "wins": 12,
-    "losses": 9
+    "losses": 10
   },
   "FRUM#591": {
     "name": "Doc Holliday",
@@ -177,7 +177,7 @@
     "name": "aSig",
     "tag": "ASIG#701",
     "rank": "GOLD 1",
-    "rating": 1503,
+    "rating": 1488.3,
     "characters": [
       "Falcon"
     ],
@@ -185,7 +185,7 @@
       "100.0"
     ],
     "wins": 6,
-    "losses": 8
+    "losses": 9
   },
   "JUST#577": {
     "name": "6thOnTierlist",
@@ -361,16 +361,16 @@
     "name": "Hermes Jackson",
     "tag": "YOSH#458",
     "rank": "PLATINUM 1",
-    "rating": 1761.1,
+    "rating": 1823.5,
     "characters": [
       "Yoshi",
       "DK"
     ],
     "percentages": [
-      "96.9",
-      "3.1"
+      "96.8",
+      "3.2"
     ],
-    "wins": 127,
+    "wins": 132,
     "losses": 147
   },
   "DEE#218": {
@@ -421,17 +421,17 @@
     "name": "Fuelperks",
     "tag": "DANK#954",
     "rank": "GOLD 1",
-    "rating": 1510.1,
+    "rating": 1494,
     "characters": [
       "Marth",
       "Puff"
     ],
     "percentages": [
-      "63.2",
-      "36.6"
+      "63.4",
+      "36.4"
     ],
-    "wins": 98,
-    "losses": 99
+    "wins": 100,
+    "losses": 102
   },
   "NCRO#183": {
     "name": "XP Waste",
@@ -609,18 +609,18 @@
     "name": "wizardbones",
     "tag": "WIZ#007",
     "rank": "BRONZE 1",
-    "rating": 546.9,
+    "rating": 510.7,
     "characters": [
       "Falcon",
       "G&W",
       "Fox"
     ],
     "percentages": [
-      "82.6",
-      "8.7",
-      "8.7"
+      "84.9",
+      "7.5",
+      "7.5"
     ],
     "wins": 5,
-    "losses": 16
+    "losses": 19
   }
 }
