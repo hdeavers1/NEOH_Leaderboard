@@ -63,7 +63,7 @@
     "name": "Auto Piloting",
     "tag": "MAYO#795",
     "rank": "PLATINUM 1",
-    "rating": 1828.8,
+    "rating": 1827.2,
     "characters": [
       "Falcon",
       "DK"
@@ -72,8 +72,8 @@
       "94.5",
       "5.5"
     ],
-    "wins": 179,
-    "losses": 206
+    "wins": 187,
+    "losses": 215
   },
   "PANC#613": {
     "name": "panchito$",
@@ -235,14 +235,14 @@
     "name": "2framez",
     "tag": "BLSE#808",
     "rank": "GRANDMASTER",
-    "rating": 2521.9,
+    "rating": 2587,
     "characters": [
       "Pikachu"
     ],
     "percentages": [
       "100.0"
     ],
-    "wins": 24,
+    "wins": 33,
     "losses": 1
   },
   "FLOW#08": {
@@ -361,7 +361,7 @@
     "name": "Hermes Jackson",
     "tag": "YOSH#458",
     "rank": "PLATINUM 1",
-    "rating": 1823.5,
+    "rating": 1785.4,
     "characters": [
       "Yoshi",
       "DK"
@@ -370,8 +370,8 @@
       "96.8",
       "3.2"
     ],
-    "wins": 132,
-    "losses": 147
+    "wins": 134,
+    "losses": 153
   },
   "DEE#218": {
     "name": "eyes emoji",
@@ -535,6 +535,16 @@
     "wins": 0,
     "losses": 0
   },
+  "LAND#19": {
+    "name": "sweet",
+    "tag": "LAND#19",
+    "rank": "NONE",
+    "rating": 0,
+    "characters": [],
+    "percentages": [],
+    "wins": 0,
+    "losses": 0
+  },
   "SYKO#921": {
     "name": "syko",
     "tag": "SYKO#921",
@@ -599,18 +609,18 @@
     "name": "wizardbones",
     "tag": "WIZ#007",
     "rank": "BRONZE 1",
-    "rating": 510.7,
+    "rating": 498.3,
     "characters": [
       "Falcon",
       "G&W",
       "Fox"
     ],
     "percentages": [
-      "84.9",
-      "7.5",
-      "7.5"
+      "83.1",
+      "10.2",
+      "6.8"
     ],
     "wins": 5,
-    "losses": 19
+    "losses": 22
   }
 }
