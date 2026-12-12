@@ -279,19 +279,19 @@
     "name": "Young Wunna",
     "tag": "WEGG#462",
     "rank": "DIAMOND 1",
-    "rating": 2063.2,
+    "rating": 2034.7,
     "characters": [
       "Fox",
       "Marth",
       "Falcon"
     ],
     "percentages": [
-      "60.8",
-      "34.6",
-      "4.5"
+      "61.5",
+      "34.2",
+      "4.3"
     ],
-    "wins": 98,
-    "losses": 97
+    "wins": 101,
+    "losses": 102
   },
   "DNZO#333": {
     "name": "the thinker",
@@ -528,16 +528,6 @@
   "PHNX#609": {
     "name": "Phoenix",
     "tag": "PHNX#609",
-    "rank": "NONE",
-    "rating": 0,
-    "characters": [],
-    "percentages": [],
-    "wins": 0,
-    "losses": 0
-  },
-  "LAND#19": {
-    "name": "sweet",
-    "tag": "LAND#19",
     "rank": "NONE",
     "rating": 0,
     "characters": [],
