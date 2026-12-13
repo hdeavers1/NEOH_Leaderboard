@@ -63,17 +63,17 @@
     "name": "Auto Piloting",
     "tag": "MAYO#795",
     "rank": "PLATINUM 1",
-    "rating": 1827.2,
+    "rating": 1825.2,
     "characters": [
       "Falcon",
       "DK"
     ],
     "percentages": [
-      "94.5",
-      "5.5"
+      "94.4",
+      "5.6"
     ],
-    "wins": 187,
-    "losses": 215
+    "wins": 203,
+    "losses": 231
   },
   "PANC#613": {
     "name": "panchito$",
@@ -421,17 +421,17 @@
     "name": "Fuelperks",
     "tag": "DANK#954",
     "rank": "GOLD 1",
-    "rating": 1494,
+    "rating": 1495.1,
     "characters": [
       "Marth",
       "Puff"
     ],
     "percentages": [
-      "63.4",
-      "36.4"
+      "63.3",
+      "36.5"
     ],
-    "wins": 100,
-    "losses": 102
+    "wins": 101,
+    "losses": 103
   },
   "NCRO#183": {
     "name": "XP Waste",
@@ -609,18 +609,18 @@
     "name": "wizardbones",
     "tag": "WIZ#007",
     "rank": "BRONZE 1",
-    "rating": 498.3,
+    "rating": 520.8,
     "characters": [
       "Falcon",
       "G&W",
       "Fox"
     ],
     "percentages": [
-      "83.1",
-      "10.2",
-      "6.8"
+      "85.9",
+      "8.5",
+      "5.6"
     ],
-    "wins": 5,
-    "losses": 22
+    "wins": 7,
+    "losses": 26
   }
 }
