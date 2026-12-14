@@ -279,19 +279,19 @@
     "name": "Young Wunna",
     "tag": "WEGG#462",
     "rank": "DIAMOND 1",
-    "rating": 2039.9,
+    "rating": 2053.7,
     "characters": [
       "Fox",
       "Marth",
       "Falcon"
     ],
     "percentages": [
-      "61.5",
-      "34.2",
-      "4.3"
+      "62.2",
+      "33.7",
+      "4.2"
     ],
-    "wins": 104,
-    "losses": 103
+    "wins": 106,
+    "losses": 105
   },
   "DNZO#333": {
     "name": "the thinker",
@@ -421,17 +421,17 @@
     "name": "Fuelperks",
     "tag": "DANK#954",
     "rank": "GOLD 1",
-    "rating": 1495.1,
+    "rating": 1501.3,
     "characters": [
       "Marth",
       "Puff"
     ],
     "percentages": [
-      "63.3",
-      "36.5"
+      "63.7",
+      "36.1"
     ],
-    "wins": 101,
-    "losses": 103
+    "wins": 102,
+    "losses": 104
   },
   "NCRO#183": {
     "name": "XP Waste",
