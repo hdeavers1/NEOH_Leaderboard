@@ -63,17 +63,17 @@
     "name": "Auto Piloting",
     "tag": "MAYO#795",
     "rank": "PLATINUM 2",
-    "rating": 1873.2,
+    "rating": 1872.2,
     "characters": [
       "Falcon",
       "DK"
     ],
     "percentages": [
-      "94.4",
-      "5.6"
+      "94.2",
+      "5.8"
     ],
-    "wins": 211,
-    "losses": 237
+    "wins": 216,
+    "losses": 242
   },
   "PANC#613": {
     "name": "panchito$",
@@ -248,12 +248,16 @@
   "FLOW#08": {
     "name": "Flow",
     "tag": "FLOW#08",
-    "rank": "NONE",
-    "rating": 0,
-    "characters": [],
-    "percentages": [],
-    "wins": 0,
-    "losses": 0
+    "rank": "GOLD 2",
+    "rating": 1625.2,
+    "characters": [
+      "Marth"
+    ],
+    "percentages": [
+      "100.0"
+    ],
+    "wins": 4,
+    "losses": 1
   },
   "ZBOO#991": {
     "name": "(-:",
@@ -278,20 +282,20 @@
   "WEGG#462": {
     "name": "Young Wunna",
     "tag": "WEGG#462",
-    "rank": "DIAMOND 1",
-    "rating": 2053.7,
+    "rank": "DIAMOND 2",
+    "rating": 2091.1,
     "characters": [
       "Fox",
       "Marth",
       "Falcon"
     ],
     "percentages": [
-      "62.2",
-      "33.7",
-      "4.2"
+      "63.5",
+      "32.4",
+      "4.1"
     ],
-    "wins": 106,
-    "losses": 105
+    "wins": 115,
+    "losses": 108
   },
   "DNZO#333": {
     "name": "the thinker",
@@ -306,16 +310,16 @@
   "KM#12": {
     "name": "kneemaster12",
     "tag": "KM#12",
-    "rank": "PLATINUM 1",
-    "rating": 1812.5,
+    "rank": "PLATINUM 2",
+    "rating": 1885.9,
     "characters": [
       "Ganon"
     ],
     "percentages": [
       "100.0"
     ],
-    "wins": 10,
-    "losses": 9
+    "wins": 18,
+    "losses": 17
   },
   "PGH#412": {
     "name": "ChristmsCarroll",
@@ -421,7 +425,7 @@
     "name": "Fuelperks",
     "tag": "DANK#954",
     "rank": "GOLD 1",
-    "rating": 1501.3,
+    "rating": 1460.7,
     "characters": [
       "Marth",
       "Puff"
@@ -431,7 +435,7 @@
       "36.1"
     ],
     "wins": 102,
-    "losses": 104
+    "losses": 107
   },
   "NCRO#183": {
     "name": "XP Waste",
@@ -609,18 +613,18 @@
     "name": "wizardbones",
     "tag": "WIZ#007",
     "rank": "BRONZE 1",
-    "rating": 555.2,
+    "rating": 512.9,
     "characters": [
       "Falcon",
       "G&W",
       "Fox"
     ],
     "percentages": [
-      "86.3",
-      "8.2",
-      "5.5"
+      "88.2",
+      "7.1",
+      "4.7"
     ],
     "wins": 8,
-    "losses": 26
+    "losses": 31
   }
 }
