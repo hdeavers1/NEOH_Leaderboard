@@ -63,7 +63,7 @@
     "name": "Auto Piloting",
     "tag": "MAYO#795",
     "rank": "PLATINUM 2",
-    "rating": 1872.2,
+    "rating": 1911.4,
     "characters": [
       "Falcon",
       "DK"
@@ -72,8 +72,8 @@
       "94.2",
       "5.8"
     ],
-    "wins": 216,
-    "losses": 242
+    "wins": 223,
+    "losses": 246
   },
   "PANC#613": {
     "name": "panchito$",
@@ -248,16 +248,16 @@
   "FLOW#08": {
     "name": "Flow",
     "tag": "FLOW#08",
-    "rank": "GOLD 2",
-    "rating": 1625.2,
+    "rank": "MASTER 1",
+    "rating": 2216,
     "characters": [
       "Marth"
     ],
     "percentages": [
       "100.0"
     ],
-    "wins": 4,
-    "losses": 1
+    "wins": 16,
+    "losses": 4
   },
   "ZBOO#991": {
     "name": "(-:",
@@ -283,19 +283,19 @@
     "name": "Young Wunna",
     "tag": "WEGG#462",
     "rank": "DIAMOND 2",
-    "rating": 2091.1,
+    "rating": 2097.3,
     "characters": [
       "Fox",
       "Marth",
       "Falcon"
     ],
     "percentages": [
-      "63.5",
-      "32.4",
-      "4.1"
+      "62.3",
+      "33.7",
+      "3.8"
     ],
-    "wins": 115,
-    "losses": 108
+    "wins": 126,
+    "losses": 115
   },
   "DNZO#333": {
     "name": "the thinker",
@@ -425,17 +425,17 @@
     "name": "Fuelperks",
     "tag": "DANK#954",
     "rank": "GOLD 1",
-    "rating": 1460.7,
+    "rating": 1485.5,
     "characters": [
       "Marth",
       "Puff"
     ],
     "percentages": [
-      "63.7",
+      "63.4",
       "36.1"
     ],
-    "wins": 102,
-    "losses": 107
+    "wins": 105,
+    "losses": 108
   },
   "NCRO#183": {
     "name": "XP Waste",
@@ -540,7 +540,7 @@
     "losses": 0
   },
   "LAND#19": {
-    "name": "sweet",
+    "name": "see ya later",
     "tag": "LAND#19",
     "rank": "NONE",
     "rating": 0,
@@ -613,18 +613,20 @@
     "name": "wizardbones",
     "tag": "WIZ#007",
     "rank": "BRONZE 1",
-    "rating": 512.9,
+    "rating": 489.2,
     "characters": [
       "Falcon",
       "G&W",
-      "Fox"
+      "Fox",
+      "Falco"
     ],
     "percentages": [
-      "88.2",
-      "7.1",
-      "4.7"
+      "85.6",
+      "6.7",
+      "4.4",
+      "3.3"
     ],
     "wins": 8,
-    "losses": 31
+    "losses": 33
   }
 }
