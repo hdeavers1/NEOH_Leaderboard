@@ -162,16 +162,16 @@
   "CUTS#327": {
     "name": "Drexciya",
     "tag": "CUTS#327",
-    "rank": "DIAMOND 3",
-    "rating": 2163,
+    "rank": "DIAMOND 1",
+    "rating": 2046.9,
     "characters": [
       "Samus"
     ],
     "percentages": [
       "100.0"
     ],
-    "wins": 15,
-    "losses": 8
+    "wins": 24,
+    "losses": 22
   },
   "ASIG#701": {
     "name": "aSig",
@@ -365,17 +365,17 @@
     "name": "Hermes Jackson",
     "tag": "YOSH#458",
     "rank": "PLATINUM 1",
-    "rating": 1805.6,
+    "rating": 1803.4,
     "characters": [
       "Yoshi",
       "DK"
     ],
     "percentages": [
-      "96.6",
-      "3.4"
+      "96.7",
+      "3.3"
     ],
-    "wins": 140,
-    "losses": 158
+    "wins": 145,
+    "losses": 165
   },
   "DEE#218": {
     "name": "eyes emoji",
