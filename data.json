@@ -60,20 +60,20 @@
     "losses": 19
   },
   "MAYO#795": {
-    "name": "Auto Piloting",
+    "name": "Screen Watcher?",
     "tag": "MAYO#795",
     "rank": "PLATINUM 2",
-    "rating": 1866.5,
+    "rating": 1901.6,
     "characters": [
       "Falcon",
       "DK"
     ],
     "percentages": [
-      "94.5",
-      "5.5"
+      "94.6",
+      "5.4"
     ],
-    "wins": 239,
-    "losses": 263
+    "wins": 242,
+    "losses": 265
   },
   "PANC#613": {
     "name": "panchito$",
@@ -162,15 +162,15 @@
   "CUTS#327": {
     "name": "Drexciya",
     "tag": "CUTS#327",
-    "rank": "DIAMOND 1",
-    "rating": 2050.9,
+    "rank": "DIAMOND 3",
+    "rating": 2163,
     "characters": [
       "Samus"
     ],
     "percentages": [
       "100.0"
     ],
-    "wins": 12,
+    "wins": 15,
     "losses": 8
   },
   "ASIG#701": {
@@ -282,20 +282,20 @@
   "WEGG#462": {
     "name": "Young Wunna",
     "tag": "WEGG#462",
-    "rank": "DIAMOND 2",
-    "rating": 2116,
+    "rank": "DIAMOND 1",
+    "rating": 2046.9,
     "characters": [
       "Fox",
       "Marth",
       "Falcon"
     ],
     "percentages": [
-      "61.3",
-      "34.9",
-      "3.7"
+      "61.5",
+      "34.6",
+      "3.8"
     ],
     "wins": 133,
-    "losses": 120
+    "losses": 125
   },
   "DNZO#333": {
     "name": "the thinker",
@@ -381,14 +381,14 @@
     "name": "eyes emoji",
     "tag": "DEE#218",
     "rank": "GOLD 2",
-    "rating": 1603.9,
+    "rating": 1638.5,
     "characters": [
       "Mewtwo"
     ],
     "percentages": [
       "100.0"
     ],
-    "wins": 10,
+    "wins": 11,
     "losses": 11
   },
   "SUCC#860": {
@@ -425,16 +425,16 @@
     "name": "Fuelperks",
     "tag": "DANK#954",
     "rank": "GOLD 1",
-    "rating": 1498.2,
+    "rating": 1506.3,
     "characters": [
       "Marth",
       "Puff"
     ],
     "percentages": [
-      "63.3",
-      "36.1"
+      "63.4",
+      "36.0"
     ],
-    "wins": 106,
+    "wins": 107,
     "losses": 108
   },
   "NCRO#183": {
