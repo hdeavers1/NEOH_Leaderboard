@@ -36,7 +36,7 @@
     "losses": 12
   },
   "BIGO#869": {
-    "name": "flugame",
+    "name": "PerkCord Mod",
     "tag": "BIGO#869",
     "rank": "NONE",
     "rating": 0,
@@ -283,7 +283,7 @@
     "name": "Young Wunna",
     "tag": "WEGG#462",
     "rank": "DIAMOND 1",
-    "rating": 2046.9,
+    "rating": 2032.4,
     "characters": [
       "Fox",
       "Marth",
@@ -292,10 +292,10 @@
     "percentages": [
       "61.5",
       "34.6",
-      "3.8"
+      "3.7"
     ],
-    "wins": 133,
-    "losses": 125
+    "wins": 134,
+    "losses": 127
   },
   "DNZO#333": {
     "name": "the thinker",
@@ -425,17 +425,17 @@
     "name": "Fuelperks",
     "tag": "DANK#954",
     "rank": "GOLD 1",
-    "rating": 1506.3,
+    "rating": 1498.4,
     "characters": [
       "Marth",
       "Puff"
     ],
     "percentages": [
-      "63.4",
-      "36.0"
+      "63.6",
+      "35.8"
     ],
     "wins": 107,
-    "losses": 108
+    "losses": 109
   },
   "NCRO#183": {
     "name": "XP Waste",
