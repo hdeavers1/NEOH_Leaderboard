@@ -508,16 +508,16 @@
   "VYV#0": {
     "name": "vyv",
     "tag": "VYV#0",
-    "rank": "PENDING",
-    "rating": 2,
+    "rank": "SILVER 2",
+    "rating": 1270.2,
     "characters": [
       "Fox"
     ],
     "percentages": [
       "100.0"
     ],
-    "wins": 0,
-    "losses": 3
+    "wins": 4,
+    "losses": 5
   },
   "JDBN#000": {
     "name": "jodben",
