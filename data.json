@@ -63,7 +63,7 @@
     "name": "Screen Watcher?",
     "tag": "MAYO#795",
     "rank": "PLATINUM 3",
-    "rating": 1932.1,
+    "rating": 1942.3,
     "characters": [
       "Falcon",
       "DK"
@@ -72,7 +72,7 @@
       "94.7",
       "5.3"
     ],
-    "wins": 247,
+    "wins": 248,
     "losses": 269
   },
   "PANC#613": {
@@ -365,7 +365,7 @@
     "name": "Hermes Jackson",
     "tag": "YOSH#458",
     "rank": "PLATINUM 1",
-    "rating": 1803.4,
+    "rating": 1813.1,
     "characters": [
       "Yoshi",
       "DK"
@@ -374,8 +374,8 @@
       "96.7",
       "3.3"
     ],
-    "wins": 145,
-    "losses": 165
+    "wins": 150,
+    "losses": 171
   },
   "DEE#218": {
     "name": "eyes emoji",
@@ -425,17 +425,17 @@
     "name": "Fuelperks",
     "tag": "DANK#954",
     "rank": "GOLD 1",
-    "rating": 1481.5,
+    "rating": 1496.8,
     "characters": [
       "Marth",
       "Puff"
     ],
     "percentages": [
-      "63.6",
-      "35.8"
+      "63.7",
+      "35.5"
     ],
-    "wins": 107,
-    "losses": 110
+    "wins": 110,
+    "losses": 111
   },
   "NCRO#183": {
     "name": "XP Waste",
