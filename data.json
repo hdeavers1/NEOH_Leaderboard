@@ -191,15 +191,15 @@
     "name": "6thOnTierlist",
     "tag": "JUST#577",
     "rank": "GRANDMASTER",
-    "rating": 2536.3,
+    "rating": 2586.2,
     "characters": [
       "Sheik"
     ],
     "percentages": [
       "100.0"
     ],
-    "wins": 49,
-    "losses": 15
+    "wins": 59,
+    "losses": 17
   },
   "SPOT#861": {
     "name": "Stimulant fiend",
@@ -364,8 +364,8 @@
   "YOSH#458": {
     "name": "Hermes Jackson",
     "tag": "YOSH#458",
-    "rank": "PLATINUM 1",
-    "rating": 1804.9,
+    "rank": "PLATINUM 2",
+    "rating": 1849,
     "characters": [
       "Yoshi",
       "DK"
@@ -374,7 +374,7 @@
       "96.6",
       "3.4"
     ],
-    "wins": 163,
+    "wins": 167,
     "losses": 187
   },
   "DEE#218": {
