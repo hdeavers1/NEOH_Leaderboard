@@ -62,18 +62,18 @@
   "MAYO#795": {
     "name": "Screen Watcher?",
     "tag": "MAYO#795",
-    "rank": "PLATINUM 3",
-    "rating": 1990.5,
+    "rank": "DIAMOND 1",
+    "rating": 2012,
     "characters": [
       "Falcon",
       "DK"
     ],
     "percentages": [
-      "94.7",
-      "5.3"
+      "94.8",
+      "5.2"
     ],
-    "wins": 260,
-    "losses": 276
+    "wins": 263,
+    "losses": 278
   },
   "PANC#613": {
     "name": "panchito$",
@@ -148,30 +148,30 @@
   "FRUM#591": {
     "name": "Doc Holliday",
     "tag": "FRUM#591",
-    "rank": "PLATINUM 1",
-    "rating": 1779.8,
+    "rank": "PLATINUM 2",
+    "rating": 1853.3,
     "characters": [
       "Falco"
     ],
     "percentages": [
       "100.0"
     ],
-    "wins": 6,
-    "losses": 9
+    "wins": 7,
+    "losses": 10
   },
   "CUTS#327": {
     "name": "Samus Merrill",
     "tag": "CUTS#327",
     "rank": "DIAMOND 2",
-    "rating": 2113.8,
+    "rating": 2096,
     "characters": [
       "Samus"
     ],
     "percentages": [
       "100.0"
     ],
-    "wins": 43,
-    "losses": 37
+    "wins": 45,
+    "losses": 41
   },
   "ASIG#701": {
     "name": "aSig",
@@ -249,15 +249,15 @@
     "name": "Flow",
     "tag": "FLOW#08",
     "rank": "MASTER 1",
-    "rating": 2216,
+    "rating": 2270.2,
     "characters": [
       "Marth"
     ],
     "percentages": [
       "100.0"
     ],
-    "wins": 16,
-    "losses": 4
+    "wins": 24,
+    "losses": 9
   },
   "ZBOO#991": {
     "name": "(-:",
@@ -425,17 +425,17 @@
     "name": "Fuelperks",
     "tag": "DANK#954",
     "rank": "GOLD 1",
-    "rating": 1484.7,
+    "rating": 1482.3,
     "characters": [
       "Marth",
       "Puff"
     ],
     "percentages": [
-      "64.1",
-      "35.2"
+      "64.0",
+      "35.3"
     ],
-    "wins": 111,
-    "losses": 113
+    "wins": 112,
+    "losses": 115
   },
   "NCRO#183": {
     "name": "XP Waste",
@@ -613,7 +613,7 @@
     "name": "wizardbones",
     "tag": "WIZ#007",
     "rank": "BRONZE 1",
-    "rating": 519.8,
+    "rating": 549,
     "characters": [
       "Falcon",
       "Falco",
@@ -621,12 +621,12 @@
       "Fox"
     ],
     "percentages": [
-      "72.6",
-      "16.0",
-      "7.5",
-      "3.8"
+      "70.6",
+      "18.3",
+      "7.3",
+      "3.7"
     ],
-    "wins": 10,
+    "wins": 11,
     "losses": 38
   }
 }
