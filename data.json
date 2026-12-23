@@ -310,16 +310,16 @@
   "KM#12": {
     "name": "kneemaster12",
     "tag": "KM#12",
-    "rank": "PLATINUM 3",
-    "rating": 1969.3,
+    "rank": "PLATINUM 2",
+    "rating": 1919.1,
     "characters": [
       "Ganon"
     ],
     "percentages": [
       "100.0"
     ],
-    "wins": 24,
-    "losses": 18
+    "wins": 29,
+    "losses": 25
   },
   "PGH#412": {
     "name": "ChristmsCarroll",
@@ -425,16 +425,16 @@
     "name": "Fuelperks",
     "tag": "DANK#954",
     "rank": "GOLD 1",
-    "rating": 1482.2,
+    "rating": 1527.8,
     "characters": [
       "Marth",
       "Puff"
     ],
     "percentages": [
-      "63.9",
-      "35.4"
+      "64.0",
+      "35.3"
     ],
-    "wins": 114,
+    "wins": 117,
     "losses": 117
   },
   "NCRO#183": {
