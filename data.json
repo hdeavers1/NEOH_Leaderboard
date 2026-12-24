@@ -36,7 +36,7 @@
     "losses": 12
   },
   "BIGO#869": {
-    "name": "PerkCord Mod",
+    "name": "fuelperks",
     "tag": "BIGO#869",
     "rank": "NONE",
     "rating": 0,
@@ -283,19 +283,19 @@
     "name": "Young Wunna",
     "tag": "WEGG#462",
     "rank": "DIAMOND 2",
-    "rating": 2104.8,
+    "rating": 2129.3,
     "characters": [
       "Fox",
       "Marth",
       "Falcon"
     ],
     "percentages": [
-      "62.5",
-      "33.4",
-      "3.9"
+      "62.7",
+      "33.3",
+      "3.8"
     ],
-    "wins": 147,
-    "losses": 132
+    "wins": 151,
+    "losses": 134
   },
   "DNZO#333": {
     "name": "the thinker",
@@ -310,16 +310,16 @@
   "KM#12": {
     "name": "kneemaster12",
     "tag": "KM#12",
-    "rank": "PLATINUM 2",
-    "rating": 1925.2,
+    "rank": "PLATINUM 3",
+    "rating": 1970.8,
     "characters": [
       "Ganon"
     ],
     "percentages": [
       "100.0"
     ],
-    "wins": 32,
-    "losses": 27
+    "wins": 39,
+    "losses": 30
   },
   "PGH#412": {
     "name": "ChristmsCarroll",
@@ -364,18 +364,18 @@
   "YOSH#458": {
     "name": "Hermes Jackson",
     "tag": "YOSH#458",
-    "rank": "PLATINUM 2",
-    "rating": 1849,
+    "rank": "PLATINUM 1",
+    "rating": 1827.7,
     "characters": [
       "Yoshi",
       "DK"
     ],
     "percentages": [
-      "96.6",
-      "3.4"
+      "96.7",
+      "3.3"
     ],
-    "wins": 167,
-    "losses": 187
+    "wins": 168,
+    "losses": 191
   },
   "DEE#218": {
     "name": "Talladega",
@@ -425,17 +425,17 @@
     "name": "Fuelperks",
     "tag": "DANK#954",
     "rank": "GOLD 1",
-    "rating": 1527.8,
+    "rating": 1526.1,
     "characters": [
       "Marth",
       "Puff"
     ],
     "percentages": [
-      "64.0",
-      "35.3"
+      "63.8",
+      "35.5"
     ],
-    "wins": 117,
-    "losses": 117
+    "wins": 118,
+    "losses": 118
   },
   "NCRO#183": {
     "name": "XP Waste",
