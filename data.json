@@ -176,16 +176,16 @@
   "ASIG#701": {
     "name": "aSig",
     "tag": "ASIG#701",
-    "rank": "GOLD 1",
-    "rating": 1488.3,
+    "rank": "GOLD 2",
+    "rating": 1572.8,
     "characters": [
       "Falcon"
     ],
     "percentages": [
       "100.0"
     ],
-    "wins": 6,
-    "losses": 9
+    "wins": 8,
+    "losses": 11
   },
   "JUST#577": {
     "name": "6thOnTierlist",
@@ -283,19 +283,19 @@
     "name": "Young Wunna",
     "tag": "WEGG#462",
     "rank": "DIAMOND 2",
-    "rating": 2129.3,
+    "rating": 2109.4,
     "characters": [
       "Fox",
       "Marth",
       "Falcon"
     ],
     "percentages": [
-      "62.7",
-      "33.3",
-      "3.8"
+      "63.0",
+      "33.0",
+      "3.9"
     ],
-    "wins": 151,
-    "losses": 134
+    "wins": 156,
+    "losses": 137
   },
   "DNZO#333": {
     "name": "the thinker",
