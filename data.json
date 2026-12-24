@@ -129,21 +129,21 @@
     "name": "Fuelperks",
     "tag": "FUEL#375",
     "rank": "GOLD 2",
-    "rating": 1590.7,
+    "rating": 1609.3,
     "characters": [
       "Peach",
-      "Fox",
       "Pikachu",
+      "Fox",
       "Falcon"
     ],
     "percentages": [
-      "81.6",
-      "6.6",
-      "5.1",
-      "4.4"
+      "84.4",
+      "5.0",
+      "5.0",
+      "3.9"
     ],
-    "wins": 28,
-    "losses": 28
+    "wins": 39,
+    "losses": 38
   },
   "FRUM#591": {
     "name": "Doc Holliday",
