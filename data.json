@@ -128,8 +128,8 @@
   "FUEL#375": {
     "name": "Fuelperks",
     "tag": "FUEL#375",
-    "rank": "GOLD 2",
-    "rating": 1609.3,
+    "rank": "GOLD 3",
+    "rating": 1670.7,
     "characters": [
       "Peach",
       "Pikachu",
@@ -137,13 +137,13 @@
       "Falcon"
     ],
     "percentages": [
-      "84.4",
-      "5.0",
-      "5.0",
-      "3.9"
+      "86.9",
+      "4.1",
+      "4.1",
+      "2.9"
     ],
-    "wins": 39,
-    "losses": 38
+    "wins": 55,
+    "losses": 51
   },
   "FRUM#591": {
     "name": "Doc Holliday",
@@ -425,17 +425,17 @@
     "name": "Fuelperks",
     "tag": "DANK#954",
     "rank": "GOLD 1",
-    "rating": 1517.6,
+    "rating": 1518.9,
     "characters": [
       "Marth",
       "Puff"
     ],
     "percentages": [
-      "64.1",
-      "35.2"
+      "64.2",
+      "35.1"
     ],
-    "wins": 121,
-    "losses": 123
+    "wins": 122,
+    "losses": 124
   },
   "NCRO#183": {
     "name": "XP Waste",
