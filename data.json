@@ -2,18 +2,18 @@
   "WWJ#916": {
     "name": "Lil Bitta Uh Uh",
     "tag": "WWJ#916",
-    "rank": "PLATINUM 1",
-    "rating": 1837.2,
+    "rank": "PLATINUM 2",
+    "rating": 1896.9,
     "characters": [
       "Falcon",
       "Falco"
     ],
     "percentages": [
-      "94.1",
-      "5.9"
+      "94.5",
+      "5.5"
     ],
-    "wins": 25,
-    "losses": 18
+    "wins": 28,
+    "losses": 19
   },
   "JUBS#579": {
     "name": "Lub",
@@ -60,7 +60,7 @@
     "losses": 19
   },
   "MAYO#795": {
-    "name": "Screen Watcher?",
+    "name": "Hermes Jackson",
     "tag": "MAYO#795",
     "rank": "DIAMOND 1",
     "rating": 2012,
@@ -176,15 +176,15 @@
   "ASIG#701": {
     "name": "aSig",
     "tag": "ASIG#701",
-    "rank": "GOLD 2",
-    "rating": 1634.9,
+    "rank": "GOLD 3",
+    "rating": 1673.1,
     "characters": [
       "Falcon"
     ],
     "percentages": [
       "100.0"
     ],
-    "wins": 10,
+    "wins": 11,
     "losses": 12
   },
   "JUST#577": {
@@ -364,18 +364,18 @@
   "YOSH#458": {
     "name": "Hermes Jackson",
     "tag": "YOSH#458",
-    "rank": "PLATINUM 1",
-    "rating": 1827.7,
+    "rank": "PLATINUM 2",
+    "rating": 1860.1,
     "characters": [
       "Yoshi",
       "DK"
     ],
     "percentages": [
-      "96.7",
-      "3.3"
+      "96.8",
+      "3.2"
     ],
-    "wins": 168,
-    "losses": 191
+    "wins": 174,
+    "losses": 193
   },
   "DEE#218": {
     "name": "Talladega",
@@ -424,18 +424,18 @@
   "DANK#954": {
     "name": "Fuelperks",
     "tag": "DANK#954",
-    "rank": "GOLD 1",
-    "rating": 1518.9,
+    "rank": "GOLD 2",
+    "rating": 1565.1,
     "characters": [
       "Marth",
       "Puff"
     ],
     "percentages": [
-      "64.2",
-      "35.1"
+      "65.0",
+      "34.4"
     ],
-    "wins": 122,
-    "losses": 124
+    "wins": 127,
+    "losses": 126
   },
   "NCRO#183": {
     "name": "XP Waste",
