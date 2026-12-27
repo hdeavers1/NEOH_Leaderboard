@@ -129,7 +129,7 @@
     "name": "Fuelperks",
     "tag": "FUEL#375",
     "rank": "GOLD 3",
-    "rating": 1676.8,
+    "rating": 1694.5,
     "characters": [
       "Peach",
       "Pikachu",
@@ -137,12 +137,12 @@
       "Falcon"
     ],
     "percentages": [
-      "87.8",
+      "88.0",
       "3.8",
       "3.8",
-      "2.7"
+      "2.6"
     ],
-    "wins": 59,
+    "wins": 60,
     "losses": 56
   },
   "FRUM#591": {
