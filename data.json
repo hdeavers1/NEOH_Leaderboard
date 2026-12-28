@@ -378,7 +378,7 @@
     "losses": 200
   },
   "DEE#218": {
-    "name": "Talladega",
+    "name": "woo-oo!",
     "tag": "DEE#218",
     "rank": "GOLD 2",
     "rating": 1638.5,
@@ -414,12 +414,16 @@
   "WICE#699": {
     "name": "Nintendude",
     "tag": "WICE#699",
-    "rank": "NONE",
-    "rating": 0,
-    "characters": [],
-    "percentages": [],
-    "wins": 0,
-    "losses": 0
+    "rank": "MASTER 1",
+    "rating": 2203,
+    "characters": [
+      "ICs"
+    ],
+    "percentages": [
+      "100.0"
+    ],
+    "wins": 18,
+    "losses": 10
   },
   "DANK#954": {
     "name": "Fuelperks",
@@ -509,14 +513,14 @@
     "name": "vyv",
     "tag": "VYV#0",
     "rank": "SILVER 2",
-    "rating": 1194.4,
+    "rating": 1235.8,
     "characters": [
       "Fox"
     ],
     "percentages": [
       "100.0"
     ],
-    "wins": 4,
+    "wins": 5,
     "losses": 7
   },
   "JDBN#000": {
