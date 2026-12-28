@@ -282,20 +282,20 @@
   "WEGG#462": {
     "name": "Young Wunna",
     "tag": "WEGG#462",
-    "rank": "DIAMOND 2",
-    "rating": 2109.4,
+    "rank": "DIAMOND 1",
+    "rating": 2053.5,
     "characters": [
       "Fox",
       "Marth",
       "Falcon"
     ],
     "percentages": [
-      "63.0",
-      "33.0",
-      "3.9"
+      "62.3",
+      "33.8",
+      "3.8"
     ],
-    "wins": 156,
-    "losses": 137
+    "wins": 159,
+    "losses": 142
   },
   "DNZO#333": {
     "name": "the thinker",
@@ -364,18 +364,18 @@
   "YOSH#458": {
     "name": "Hermes Jackson",
     "tag": "YOSH#458",
-    "rank": "PLATINUM 2",
-    "rating": 1860.1,
+    "rank": "PLATINUM 1",
+    "rating": 1819.9,
     "characters": [
       "Yoshi",
       "DK"
     ],
     "percentages": [
-      "96.8",
-      "3.2"
+      "96.9",
+      "3.1"
     ],
-    "wins": 174,
-    "losses": 193
+    "wins": 178,
+    "losses": 200
   },
   "DEE#218": {
     "name": "Talladega",
@@ -425,17 +425,17 @@
     "name": "Fuelperks",
     "tag": "DANK#954",
     "rank": "GOLD 2",
-    "rating": 1565.1,
+    "rating": 1586.6,
     "characters": [
       "Marth",
       "Puff"
     ],
     "percentages": [
-      "65.0",
-      "34.4"
+      "65.7",
+      "33.7"
     ],
-    "wins": 127,
-    "losses": 126
+    "wins": 132,
+    "losses": 128
   },
   "NCRO#183": {
     "name": "XP Waste",
