@@ -282,20 +282,20 @@
   "WEGG#462": {
     "name": "Young Wunna",
     "tag": "WEGG#462",
-    "rank": "DIAMOND 1",
-    "rating": 2072.8,
+    "rank": "DIAMOND 2",
+    "rating": 2084.2,
     "characters": [
       "Fox",
       "Marth",
       "Falcon"
     ],
     "percentages": [
-      "62.7",
-      "33.5",
-      "3.7"
+      "62.6",
+      "33.4",
+      "3.8"
     ],
-    "wins": 162,
-    "losses": 143
+    "wins": 168,
+    "losses": 150
   },
   "DNZO#333": {
     "name": "the thinker",
@@ -513,7 +513,7 @@
     "name": "vyv",
     "tag": "VYV#0",
     "rank": "SILVER 2",
-    "rating": 1212.4,
+    "rating": 1190.8,
     "characters": [
       "Fox"
     ],
@@ -521,7 +521,7 @@
       "100.0"
     ],
     "wins": 5,
-    "losses": 8
+    "losses": 9
   },
   "JDBN#000": {
     "name": "jodben",
@@ -544,7 +544,7 @@
     "losses": 0
   },
   "LAND#19": {
-    "name": "troy mcclure",
+    "name": "neil perry",
     "tag": "LAND#19",
     "rank": "NONE",
     "rating": 0,
