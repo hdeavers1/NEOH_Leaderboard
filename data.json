@@ -1,6 +1,6 @@
 {
   "WWJ#916": {
-    "name": "Lil Bitta Uh Uh",
+    "name": "WhyIsGamora",
     "tag": "WWJ#916",
     "rank": "PLATINUM 2",
     "rating": 1896.9,
@@ -149,15 +149,15 @@
     "name": "Doc Holliday",
     "tag": "FRUM#591",
     "rank": "PLATINUM 2",
-    "rating": 1853.3,
+    "rating": 1881,
     "characters": [
       "Falco"
     ],
     "percentages": [
       "100.0"
     ],
-    "wins": 7,
-    "losses": 10
+    "wins": 8,
+    "losses": 11
   },
   "CUTS#327": {
     "name": "Samus Merrill",
@@ -191,15 +191,15 @@
     "name": "6thOnTierlist",
     "tag": "JUST#577",
     "rank": "GRANDMASTER",
-    "rating": 2586.2,
+    "rating": 2520.3,
     "characters": [
       "Sheik"
     ],
     "percentages": [
       "100.0"
     ],
-    "wins": 59,
-    "losses": 17
+    "wins": 64,
+    "losses": 23
   },
   "SPOT#861": {
     "name": "Stimulant fiend",
@@ -570,18 +570,18 @@
   "JFOX#178": {
     "name": "Homestar",
     "tag": "JFOX#178",
-    "rank": "GOLD 2",
-    "rating": 1567.1,
+    "rank": "PLATINUM 1",
+    "rating": 1756.9,
     "characters": [
       "Fox",
       "Mario"
     ],
     "percentages": [
-      "69.6",
-      "30.4"
+      "71.0",
+      "29.0"
     ],
-    "wins": 4,
-    "losses": 6
+    "wins": 6,
+    "losses": 7
   },
   "COCK#0": {
     "name": "Yung Weej",
