@@ -128,8 +128,8 @@
   "FUEL#375": {
     "name": "Fuelperks",
     "tag": "FUEL#375",
-    "rank": "GOLD 3",
-    "rating": 1694.5,
+    "rank": "PLATINUM 1",
+    "rating": 1755.3,
     "characters": [
       "Peach",
       "Pikachu",
@@ -137,13 +137,13 @@
       "Falcon"
     ],
     "percentages": [
-      "88.0",
-      "3.8",
-      "3.8",
-      "2.6"
+      "89.4",
+      "3.3",
+      "3.3",
+      "2.3"
     ],
-    "wins": 60,
-    "losses": 56
+    "wins": 70,
+    "losses": 62
   },
   "FRUM#591": {
     "name": "Doc Holliday",
@@ -365,17 +365,17 @@
     "name": "Hermes Jackson",
     "tag": "YOSH#458",
     "rank": "PLATINUM 1",
-    "rating": 1812.4,
+    "rating": 1807.6,
     "characters": [
       "Yoshi",
       "DK"
     ],
     "percentages": [
-      "96.8",
-      "3.2"
+      "96.9",
+      "3.1"
     ],
-    "wins": 184,
-    "losses": 206
+    "wins": 185,
+    "losses": 208
   },
   "DEE#218": {
     "name": "woo-oo!",
@@ -429,17 +429,17 @@
     "name": "Fuelperks",
     "tag": "DANK#954",
     "rank": "GOLD 2",
-    "rating": 1597.5,
+    "rating": 1586.6,
     "characters": [
       "Marth",
       "Puff"
     ],
     "percentages": [
-      "66.6",
-      "32.8"
+      "66.5",
+      "32.9"
     ],
-    "wins": 136,
-    "losses": 131
+    "wins": 137,
+    "losses": 132
   },
   "NCRO#183": {
     "name": "XP Waste",
