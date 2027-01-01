@@ -177,15 +177,15 @@
     "name": "aSig",
     "tag": "ASIG#701",
     "rank": "GOLD 3",
-    "rating": 1673.1,
+    "rating": 1741,
     "characters": [
       "Falcon"
     ],
     "percentages": [
       "100.0"
     ],
-    "wins": 11,
-    "losses": 12
+    "wins": 15,
+    "losses": 13
   },
   "JUST#577": {
     "name": "6thOnTierlist",
@@ -322,7 +322,7 @@
     "losses": 33
   },
   "PGH#412": {
-    "name": "NewYear NewGun!",
+    "name": "Ft. PGH Carroll",
     "tag": "PGH#412",
     "rank": "DIAMOND 3",
     "rating": 2145.3,
@@ -365,17 +365,17 @@
     "name": "Hermes Jackson",
     "tag": "YOSH#458",
     "rank": "PLATINUM 1",
-    "rating": 1819.6,
+    "rating": 1764.3,
     "characters": [
       "Yoshi",
       "DK"
     ],
     "percentages": [
-      "96.8",
-      "3.2"
+      "96.6",
+      "3.4"
     ],
-    "wins": 194,
-    "losses": 215
+    "wins": 198,
+    "losses": 225
   },
   "DEE#218": {
     "name": "woo-oo!",
@@ -544,7 +544,7 @@
     "losses": 0
   },
   "LAND#19": {
-    "name": "marth on fd",
+    "name": "neil perry",
     "tag": "LAND#19",
     "rank": "NONE",
     "rating": 0,
@@ -617,7 +617,7 @@
     "name": "wizardbones",
     "tag": "WIZ#007",
     "rank": "BRONZE 1",
-    "rating": 549,
+    "rating": 566.2,
     "characters": [
       "Falcon",
       "Falco",
@@ -625,12 +625,12 @@
       "Fox"
     ],
     "percentages": [
-      "70.6",
-      "18.3",
-      "7.3",
-      "3.7"
+      "65.8",
+      "23.9",
+      "6.8",
+      "3.4"
     ],
-    "wins": 11,
-    "losses": 38
+    "wins": 12,
+    "losses": 41
   }
 }
